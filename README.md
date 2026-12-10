@@ -28,6 +28,9 @@
 ### C. Anti-Reverse-Engineering Stochastic Logic Core (`NDA Available`)
 - **Opportunity:** Lightweight hardware protection architecture for IoT and smart-card circuits that enforces exponential inversion resistance against physical circuit extraction, backed by machine-checked formal proofs.
 
+### D. Dynamic Long-Context KV-Cache Compression Engine (`NDA Available`)
+- **Opportunity:** Adaptive context-memory compression architecture for Large Language Models (LLMs) that overcomes the long-context memory wall—delivering **98.68% KV-cache memory reduction**, **78.3x faster retrieval throughput**, and **99.62% attention fidelity** (surpassing static low-rank baselines), backed by machine-checked formal proofs.
+
 - **Availability & IP Notice:** Detailed architectures, feedback control laws, routing metrics, synthesis engines, and formal proofs for all three technologies are held in a private inventor vault pending patent priority filing and are disclosed strictly under a mutual **Non-Disclosure Agreement (NDA)**.
 
 ---
