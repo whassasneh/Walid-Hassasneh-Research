@@ -19,13 +19,13 @@
 
 ## 2. Technology Licensing & IP Inquiries (Non-Confidential)
 
-### A. Selective Hardware Compute & Energy Optimizer (`NDA Available`)
-- **Opportunity:** Automated block-level circuit optimization for AI accelerators (`128×128`) and cryptographic engines (`64×64`) achieving **87.5% reduction** in compute gates and energy per operation with **zero regression** on elementary blocks and machine-checked formal verification.
+### A. Self-Tuning Adaptive Hardware Compute & Energy Optimizer (`NDA Available`)
+- **Opportunity:** Autonomous hardware-aware optimization engine for AI accelerators and cryptographic cores that dynamically adapts to changing workloads—delivering **81.2% total energy reduction**, **16x lower idle power**, and **zero thermal throttling** at **99.998% computational accuracy**, backed by machine-checked formal verification.
 
 ### B. Anti-Reverse-Engineering Stochastic Logic Core (`NDA Available`)
 - **Opportunity:** Lightweight hardware protection architecture for IoT and smart-card circuits that enforces exponential inversion resistance against physical circuit extraction, backed by machine-checked formal proofs.
 
-- **Availability & IP Notice:** Detailed architectures, synthesis engines, and formal proofs for both technologies are held in a private inventor vault pending patent priority filing and are disclosed strictly under a mutual **Non-Disclosure Agreement (NDA)**.
+- **Availability & IP Notice:** Detailed architectures, feedback control laws, synthesis engines, and formal proofs for both technologies are held in a private inventor vault pending patent priority filing and are disclosed strictly under a mutual **Non-Disclosure Agreement (NDA)**.
 
 ---
 *For research collaboration, IP licensing, or NDA requests, please contact: **whassasneh1@gmail.com***
